@@ -1,0 +1,28 @@
+
+<table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col">ServiceNumber</th>
+        <th scope="col">Origin</th>
+        <th scope="col">Destination</th>
+        <th scope="col">Timings</th>
+        <th scope="col">Price</th>
+        <th scope="col">Tier</th>
+       
+
+      </tr>
+    </thead>
+     <tbody>
+      <tr *ngFor="let buss of bus">
+        <a href="/recent"> <td scope="row">{{buss.servicenumber}}</td></a>
+        <td>{{buss.origin}}</td>
+        <td>{{buss.destination}}</td>
+        <td>{{buss.timings}}</td>
+        <td>{{buss.price}}</td>
+        <td>{{buss.tier}}</td>
+        <td><input type="button" value="BookSeats"  routerLink="/Bookseats"></td>
+      </tr>
+      
+    </tbody>
+  </table>
+

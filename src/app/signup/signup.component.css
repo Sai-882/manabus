@@ -1,0 +1,80 @@
+#card1{
+    width: 500px;
+    height: 500px;
+    margin-top: 100px;
+    margin-left: 440px;
+    border-top-left-radius: 15px;
+    border-top-right-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border-bottom-right-radius: 16px;
+}
+
+#user{
+    margin-top: 30px;
+    margin-left: 70px;
+}
+#email{
+    margin-top: 3px;
+    margin-left: 70px;
+}
+#number{
+    margin-top: 3px;
+    margin-left: 70px;
+}
+#pass{
+    margin-top: 3px;
+    margin-left: 70px;
+}
+
+#user input[type="text"]{
+    width: 350px;
+}
+#email input[type="text"]{
+    width: 350px;
+}
+#number input[type="text"]{
+    width: 350px;
+}
+#pass input[type="password"]{
+    width: 350px;
+}
+#but{
+    margin-left: 180px;
+}
+#but input[type="button"]{
+    width: 110px;
+    background-color: #4FB286;
+    border: 0px;
+    height: 35px;
+    color: white;
+    cursor: pointer;
+}
+
+h6{
+    float: left;
+    margin-left: 140px;
+    margin-top: 26px;
+    font-size: 17px;
+    color:black;
+}
+a{
+    float: right;
+    margin-right: 170px;
+    margin-top: 24.5px;
+    font-size: 16px;
+    
+}
+body{
+  background-color: red;
+}
+#card2{
+    width: 100%;
+    height: 750px;
+    background-image: url("C:\Users\sai\Downloads\bus-driver-concept-illustration\5510989.jpg");
+    background-position: 80%;
+    background-size: cover;
+   
+}
+label{
+    color: red;
+}

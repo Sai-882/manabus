@@ -1,0 +1,61 @@
+<div class="card">
+    <div class="container">
+        <h1><b>Connect With Us</b></h1>
+        <h6><b>We would love to respond to your queries and help you succeed.<br> Feel
+             free to get in touch with us</b></h6>
+             <br>
+             <div class="contact-box">
+                <div class="contact-left">
+                    <h3>Send your request</h3>
+                    <form>
+                        <div style="display: flex;">
+                        <div class="input-row">
+                            <div class="input-group">
+                                <label>name</label>
+                                <input type="text" placeholder="Enter your name " [(ngModel)]="xhelp.name" [ngModelOptions]="{standalone: true}">
+                            </div>
+                            <div class="input-group">
+                                <label>phone</label>
+                                <input type="text" placeholder="+91-_____" [(ngModel)]="xhelp.phone" [ngModelOptions]="{standalone: true}">
+                            </div>
+                            <br>
+                            <div style="display: inline-flex;">
+                        </div>
+                            <div class="input-group">
+                                <label>email</label>
+                                <input type="text" placeholder="Enter your Email" [(ngModel)]="xhelp.email" [ngModelOptions]="{standalone: true}">
+                            </div>
+                            <div class="input-group">
+                                <label>subject</label>
+                                <input type="text" placeholder="Enter Specific Issue" [(ngModel)]="xhelp.subject" [ngModelOptions]="{standalone: true}">
+                            </div>
+                        </div>
+                        </div>
+    
+                        <label>message</label>
+                        <textarea rows="5" placeholder="Enter your query in detail here" [(ngModel)]="xhelp.message" [ngModelOptions]="{standalone: true}"></textarea>
+    
+                        <button type="submit" (click)="helpwork()">SEND</button>
+                    </form>
+                </div>
+                <div class="contact-right">
+                    <h3>Reach Us</h3>
+                    <table>
+                        <tr>
+                            <td>Email:</td>
+                            <td>contactsupport@manabus.in</td>
+                        </tr>
+                        <br>
+                        <tr>
+                            <td>Phone:</td>
+                            <td>+91-8247070215</td>
+                        </tr>
+                        <tr>
+                            <td>Address:</td>
+                            <td>Floor no:3, Cyber-Tower,Hitech City,Hyderabad,500081</td>
+                        </tr>
+                    </table>
+                </div>
+             </div>
+    </div>
+    </div>

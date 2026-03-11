@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seat Booking</title>
+</head>
+<body>
+  <div class="cont">
+    <div class="cont2">
+      <h1>Who is Onbording?</h1>
+      <form class="form1">
+        <h3>Contact Details</h3>
+        <div class="input1">
+          <!-- <label for="Passanger">Enter Email :</label><br> -->
+         <input type="text" name="name" placeholder="Enter Email" [(ngModel)]="bus.email">
+         <!-- <p>We'll send your bus confirmation here</p> -->
+        </div>
+        <br>
+      <div class="input1">
+        <!-- <label for="number">Enter Number :</label><br> -->
+       <input type="text" name="name" placeholder="Enter  Number" [(ngModel)]="bus.number">
+       <!-- <p>Get free SMS updates about your bus</p> -->
+      </div><br>
+    </form>
+    <form class="form2">
+      <h3>Passanger Details</h3>
+      <div class="input2">
+        <!-- <label for="Passanger">Enter Name :</label><br> -->
+       <input type="text" name="name" placeholder="Enetr Full Name" [(ngModel)]="bus.name">
+      </div>
+      <br>
+      <div class="input2">
+        <!-- <label for="gender">Gender:</label><br> -->
+       <input type="text" name="name" placeholder="Gender" [(ngModel)]="bus.gender">
+      </div><br>
+      </form>
+      <form class="form3">
+      <div class="input3">
+        <h3>Enter Seats you want:</h3>
+        <!-- <label for="seats">Enter Seat</label><br> -->
+       <input type="text" name="name" placeholder="Enter Seat" [(ngModel)]="bus.seats">
+      </div><br>
+    </form>
+    <div class="but">
+    <input type="button" value="submit" (click)="addseats()" id="button"  >
+  </div>
+    </div>
+  </div>
+</body>
+</html>

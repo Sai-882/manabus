@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css?family=Lato&display=swap');
+
+*{
+    box-sizing: border-box;
+    overflow: hidden;
+}
+body{ 
+    background: url("https://img.freepik.com/free-vector/no-data-concept-illustration_114360-626.jpg?size=626&ext=jpg") no-repeat center center fixed; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Lato','sans=serif';
+    
+  }
+.form1{
+    border: 1px solid rgb(229, 227, 227);
+    border-radius: 5px;
+}
+.input1 input{
+    width: 240px;
+    height: 29px;
+    padding-left: 10px;
+    border-radius: 41px;
+    background: #ffffff;
+    box-shadow: inset -12px -12px 25px #c7c7c7,
+                inset 12px 12px 25px #ffffff;
+    border: none;
+}
+.input1{
+    padding-left: 14px;
+}
+h3{
+    padding-left: 14px;
+}
+.input2 input{
+    width: 240px;
+    height: 29px;
+    padding-left: 10px;
+    border-radius: 41px;
+    background: #ffffff;
+    box-shadow: inset -12px -12px 25px #c7c7c7,
+                inset 12px 12px 25px #ffffff;
+    border: none;
+}
+.form2{
+    border: 1px solid rgb(229, 227, 227);
+    border-radius: 5px;
+}
+.input2{
+    padding-left: 14px;
+}
+.form3{
+    border: 1px solid rgb(229, 227, 227);
+    border-radius: 5px;
+}
+.input3 input{
+    width: 240px;
+    height: 29px;
+    padding-left: 10px;
+    border-radius: 41px;
+    background: #ffffff;
+    box-shadow: inset -12px -12px 25px #c7c7c7,
+                inset 12px 12px 25px #ffffff;
+    border: none;
+}
+.input3{
+    padding-left: 14px;
+}
+.cont2{
+    margin-right: 730px;
+}
+.but{
+    position: relative;
+}
+#button{
+    width: 130px;
+    height: 30px;
+    border-radius: 9px;
+    border: none;
+    background-color: rgb(251, 73, 73);
+    color: white;
+    margin-left: 90px;
+   text-align: center;
+   margin-top: 10px;
+}

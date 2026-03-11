@@ -1,0 +1,38 @@
+<div class="card" id="card2">
+    <div class="card" id="card1">
+        <div id="user">
+            <label>Username</label>
+            <br>
+            <input type="text" placeholder="Enter username" [(ngModel)]="user.username" required>
+        </div>
+        <br>
+        <div id="email">
+            <label>Email Id</label>
+            <br>
+            <input type="text" placeholder="Enter Email"  [(ngModel)]="user.emailid" >
+        </div>
+        <br>
+        <div id="number">
+            <label>Phone Number</label>
+            <br>
+            <input type="text" placeholder="Enter Mobile Number" [(ngModel)]="user.phnumber" required>
+        </div>
+        <br>
+        <div id="pass">
+            <label>Password</label>
+            <br>
+            <input type="password"  placeholder="Enter Password" [(ngModel)]="user.password" required>
+        </div>
+        <br>
+        <div id="but">
+            <input type="button" value="Sign Up" (click)="addusers()">
+        </div>
+     <div id="log">
+         <h6>Already a user ?</h6>
+         <a routerLink="/login">Log In</a>
+     </div>
+    
+    </div>
+    
+    </div>
+

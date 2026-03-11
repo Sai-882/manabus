@@ -1,0 +1,21 @@
+<table class="table table-striped">
+    <thead>
+      <tr>
+        <th scope="col">Name</th>
+        <th scope="col">Email</th>
+        <th scope="col">Number</th>
+        <th scope="col">Gender</th>
+        <th scope="col">Seats</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let seats of seat">
+        <th scope="row">{{seats.name}}</th>
+        <td>{{seats.email}}</td>
+        <td>{{seats.number}}</td>
+        <td>{{seats.gender}}</td>
+        <td>{{seats.seats}}</td>
+      </tr>
+      
+    </tbody>
+  </table>
